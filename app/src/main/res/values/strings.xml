@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">InternZ</string>
+    <string name="about">About:</string>
+
+    <string name="intern1">Berat Baran</string>
+    <string name="title1">Android Developer</string>
+    <string name="about1">Developing friendly Android apps with Jetpack Compose ⏳</string>
+
+    <string name="intern2">Elif Toros</string>
+    <string name="title2">Back-End Developer</string>
+    <string name="about2">Developing a project named "EventApp" ⏳</string>
+
+    <string name="intern3">İrem Sinem Güney</string>
+    <string name="title3">Front-End Developer</string>
+    <string name="about3">Building a website ⏳</string>
+
+    <string name="intern4">Efe Bülbül</string>
+    <string name="title4">Front-End Developer</string>
+    <string name="about4">Building a webpage ⏳</string>
+
+    <string name="intern5">Yağmur Demirci</string>
+    <string name="title5">IOS Developer</string>
+    <string name="about5">Developing IOS apps ⏳</string>
+
+    <string name="intern6">Utku Kaya</string>
+    <string name="title6">Back-End Developer</string>
+    <string name="about6">Learning NodeJs ⏳</string>
+
+    <string name="intern7">Zeynep Müslim</string>
+    <string name="title7">IOS Developer</string>
+    <string name="about7">Developing a movie app named "CineVault" ⏳</string>
+
+    <string name="intern8">Uras Alkaya</string>
+    <string name="title8">Data Analyst</string>
+    <string name="about8">Working on data modeling ⏳</string>
+
+    <string name="intern9">Hazal Adaş</string>
+    <string name="title9">Back-End Developer</string>
+    <string name="about9">Developing a message panel ⏳</string>
+
+    <string name="intern10">Can Berk Çakır</string>
+    <string name="title10">Front-End Developer</string>
+    <string name="about10">Developing a Netflix extension ⏳</string>
+
+    <string name="intern11">Yekta Taraf</string>
+    <string name="title11">IOS Developer</string>
+    <string name="about11">Developing IOS apps ⏳</string>
+
+    <string name="intern12">Selim Behar</string>
+    <string name="title12">Android Developer</string>
+    <string name="about12">Learning Jetpack Compose ⏳</string>
+
+</resources>
